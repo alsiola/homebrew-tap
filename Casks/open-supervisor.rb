@@ -9,25 +9,25 @@ cask "open-supervisor" do
     end
   end
 
-  version "1.9.1"
+  version "1.10.0"
 
   on_macos do
     on_arm do
-      sha256 "f9af3ced641fad42892bd86f04c07eacdeb3a00773077a9bcadc9ff41288cada"
+      sha256 "125a8fd9d55b54bc619b7060703303f3005b7137de8f750a5d513054c3892c22"
       url "https://github.com/alsiola/open-supervisor/releases/download/v#{version}/open-supervisor_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d9fbc87bc8af83b987e75ce8cb21f6abf58aee73b70308e45005c8219bc42bdc"
+      sha256 "d35c87a3513dd5d3fc039af06df61210a543d9ff7030b6ef2778c7d149955c6c"
       url "https://github.com/alsiola/open-supervisor/releases/download/v#{version}/open-supervisor_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6af81b32db7ba38013b0e5ecbd84d4dc8b1fd2e8289b05029217e534da919519"
+      sha256 "345f203d1fbcbc3fc03786c390294397e14d02f81f9350cd404b67457efb323b"
       url "https://github.com/alsiola/open-supervisor/releases/download/v#{version}/open-supervisor_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "20ed907bde6c2a60f8d5ff195304d64d7acd229519ac1cd9e5b0b7d632edd9b2"
+      sha256 "79026a59a0158da702c8587641056894c5ceab1c25f1a14b87cc0cded4797d73"
       url "https://github.com/alsiola/open-supervisor/releases/download/v#{version}/open-supervisor_#{version}_linux_amd64.tar.gz"
     end
   end
